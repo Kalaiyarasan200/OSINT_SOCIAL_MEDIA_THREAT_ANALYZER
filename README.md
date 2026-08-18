@@ -6,7 +6,6 @@
 
 The application provides an interactive GUI built with **Tkinter** and allows users to analyze multiple targets, calculate risk scores, compare results, and visualize security-related metrics.
 
-> ⚠️ This project is intended for **educational purposes and authorized security testing only**.
 
 ---
 
@@ -121,8 +120,4 @@ The application calculates a basic risk score based on detected indicators.
 
 ---
 
-## ⚠️ Disclaimer
 
-This project is developed strictly for **educational and authorized security testing purposes**. Do not scan websites, applications, APKs, or systems without proper permission from the owner.
-
----
